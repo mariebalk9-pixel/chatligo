@@ -274,7 +274,14 @@ footer.ft .sp{flex:1}
 .pack{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:24px;text-align:center}
 .pack .n{font-family:var(--head);font-weight:800;font-size:3rem;line-height:1}
 .pack .u{color:var(--muted);margin:2px 0 16px}
-.pack.hot{border-color:var(--pink)}
+.pack.hot{border-color:var(--pink);box-shadow:0 0 30px rgba(255,36,66,.35);position:relative}
+.pack .tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--pink);color:#fff;font-weight:800;font-size:.76rem;border-radius:999px;padding:3px 12px;white-space:nowrap}
+.pack .lbl{font-weight:800;margin-bottom:6px}
+.pack .gift{display:inline-block;background:rgba(25,227,177,.15);color:var(--mint);font-weight:800;border-radius:999px;padding:2px 10px;font-size:.82rem;margin:0 0 10px}
+.pack .pr{font-family:var(--head);font-weight:800;font-size:1.5rem;margin:6px 0 2px}
+.pack .per{color:var(--muted);font-size:.82rem;margin-bottom:14px}
+.pack .btn{width:100%}
+.offer{background:linear-gradient(120deg,rgba(255,31,90,.25),rgba(255,176,46,.15));border:1.5px solid rgba(255,176,46,.6);border-radius:18px;padding:14px 18px;margin-bottom:18px;font-weight:700}
 .price{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .price li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .price li:last-child{border:0}
@@ -316,6 +323,47 @@ footer.ft .sp{flex:1}
 .slot{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--muted)}
 .slot .sc{width:62px;height:62px;border-radius:50%;border:1.5px dashed var(--line)}
 .stagebtn{width:100%;margin-top:4px}
+
+.rview{max-width:1100px!important}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px}
+@media (max-width:900px){.rgrid{grid-template-columns:1fr}}
+.rradar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:420px;background:radial-gradient(circle at 50% 45%,rgba(255,31,90,.14),transparent 60%);border:1px solid var(--line);border-radius:24px;padding:24px}
+.radar{position:relative;width:min(340px,80vw);height:min(340px,80vw);display:flex;align-items:center;justify-content:center}
+.radar .rr{position:absolute;border-radius:50%;border:1px solid var(--line)}
+.radar .r1{inset:0;border-style:dashed}.radar .r2{inset:12%}.radar .r3{inset:26%}.radar .r4{inset:38%}
+.radar .av.big{width:84px;height:84px;position:relative;z-index:2;box-shadow:0 0 40px rgba(255,36,66,.7)}
+.radar.go .rr{animation:rping 2.2s ease-out infinite;border-color:rgba(255,79,163,.7)}
+.radar.go .r2{animation-delay:.3s}.radar.go .r3{animation-delay:.6s}.radar.go .r4{animation-delay:.9s}
+@keyframes rping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.05);opacity:0}}
+@media (prefers-reduced-motion:reduce){.radar.go .rr{animation:none}}
+.rstat{background:rgba(255,176,46,.14);color:var(--sun);font-weight:800;border-radius:10px;padding:8px 16px;margin:0;text-align:center}
+.rchips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.rchips span{background:var(--soft);border-radius:8px;padding:5px 12px;font-weight:700;font-size:.82rem}
+.rctl{display:flex;flex-direction:column;gap:6px}
+.rhead{border-radius:20px;padding:16px;color:#fff;background:linear-gradient(135deg,#7A001C,var(--violet) 55%,var(--pink));margin-bottom:6px}
+.rhead small{font-weight:800;letter-spacing:.05em;opacity:.9}
+.rhead h2{color:#fff;font-size:1.35rem;margin:2px 0 8px}
+.rbd{display:flex;gap:8px}.rbd span{background:rgba(0,0,0,.35);border-radius:8px;padding:3px 10px;font-weight:700;font-size:.82rem}
+.rage{display:flex;align-items:center;gap:10px}.rage input{margin:0}
+.rcost{color:var(--sun);font-weight:700;margin:6px 0}
+
+.sidehead{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.tools{display:flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--soft)}
+.tools button{border:0;background:transparent;color:var(--ink);width:34px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:0}
+.tools button:hover{background:var(--card)}
+.tools button svg{width:18px;height:18px}
+.tools button.off{color:var(--muted)}
+.tools img.fl{width:22px;height:16px;border-radius:2px;object-fit:cover}
+.langpop{position:fixed;z-index:95;width:260px;max-height:70vh;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 14px 50px rgba(0,0,0,.6)}
+.langpop h4{margin:6px 8px 4px;font-family:var(--head);font-size:.8rem;color:var(--muted)}
+.langpop .lo{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;color:var(--ink);text-align:left;padding:8px 10px;border-radius:10px;font-weight:600}
+.langpop .lo:hover{background:var(--soft)}
+.langpop .lo.on{background:var(--violet);color:#fff}
+.langpop .lo img{width:22px;height:16px;border-radius:2px;object-fit:cover}
+.langpop .sw{display:flex;align-items:center;gap:10px;padding:10px;border-top:1px solid var(--line);margin-top:6px;font-weight:700}
+.trl{border:0;background:transparent;color:var(--muted);font-size:.74rem;text-decoration:underline;padding:2px 0;display:block;text-align:left}
+.trt{display:block;color:var(--ink)}
+.trn{display:block;color:var(--muted);font-size:.74rem}
 /* ===== disposition ordinateur : 3 colonnes (chambres | chat | en ligne) ===== */
 .dsk{display:none}
 .joinbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;padding:14px 16px;border-top:1px solid var(--line);background:linear-gradient(120deg,rgba(255,31,90,.18),rgba(255,79,163,.06))}
@@ -366,6 +414,9 @@ footer.ft .sp{flex:1}
   .lr>svg.ico{width:16px;height:16px;color:var(--muted);flex:none}
   .lr .n{display:flex;flex-direction:column}
   .lr.ind{margin-left:18px;padding-left:12px;border-left:2px solid var(--line);border-radius:0 11px 11px 0}
+  .lr.dd{font-weight:800}
+  .lr.dd.open{background:var(--soft)}
+  .lr.dd>svg.ico{width:16px;height:16px;color:var(--muted);margin-left:auto}
   .lrw{display:flex;align-items:center;gap:2px}
   .lrw .lr{flex:1;min-width:0}
   .chev{border:0;background:transparent;color:var(--muted);width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
@@ -482,7 +533,7 @@ footer.ft .sp{flex:1}
     <div class="steps">
       <div class="step"><h3>Créez votre compte</h3><p>Une adresse e-mail, un mot de passe, et vous recevez 10 pièces offertes.</p></div>
       <div class="step"><h3>Faites votre profil</h3><p>Pseudo, photo, ville, centres d’intérêt et ce que vous recherchez.</p></div>
-      <div class="step"><h3>Discutez</h3><p>Les chambres sont gratuites. Pour écrire en privé à une personne de l’autre genre, vous ouvrez la conversation avec quelques pièces, puis c’est illimité.</p></div>
+      <div class="step"><h3>Discutez</h3><p>Les chambres sont gratuites. Pour écrire en privé à une femme, vous ouvrez la conversation avec quelques pièces, puis c’est illimité.</p></div>
     </div>
   </section>
 
@@ -584,7 +635,7 @@ footer.ft .sp{flex:1}
 <!-- ================= APPLICATION ================= -->
 <div class="app" id="app" hidden>
   <aside class="side" id="side">
-    <a class="logo" href="#" data-logo>Chatligo</a>
+    <div class="sidehead"><a class="logo" href="#" data-logo>Chatligo</a><div class="tools" data-tools></div></div>
     <div id="navside"></div>
     <div class="dsk lpanel" id="lpanel">
       <div class="ltabs"><button type="button" id="ltR" class="on">Chambres</button><button type="button" id="ltP">Privés <span class="badge bd" id="ltPb" hidden></span></button></div>
@@ -606,6 +657,7 @@ footer.ft .sp{flex:1}
     <div class="top">
       <a class="logo" href="#" data-logo>Chatligo</a>
       <span class="sp"></span>
+      <div class="tools" data-tools></div>
       <button class="pill" id="coins" aria-live="polite" aria-label="Mes pièces"></button>
       <button class="iconbtn" id="meav" aria-label="Mon profil" style="padding:0;overflow:hidden;border:0"><span class="av sm" id="meavin"></span></button>
     </div>
@@ -748,6 +800,33 @@ footer.ft .sp{flex:1}
     </section>
 
     <!-- Boutique -->
+    <section class="view rview" id="v-random" hidden>
+      <div class="rgrid">
+        <div class="rradar">
+          <div class="radar" id="radar">
+            <span class="rr r1"></span><span class="rr r2"></span><span class="rr r3"></span><span class="rr r4"></span>
+            <div class="av big" id="radarav"></div>
+          </div>
+          <p class="rstat" id="rstat">Prêt à rencontrer quelqu’un au hasard ?</p>
+          <div class="rchips" id="rchips"></div>
+        </div>
+        <div class="rctl">
+          <div class="rhead"><small>CHAT ALÉATOIRE</small><h2>Une rencontre au hasard</h2><div class="rbd"><span id="rOn">0 en ligne</span><span>18+</span></div></div>
+          <label class="f">Mode</label>
+          <div class="chips" id="rMode"><button type="button" class="chip" data-m="chat" aria-pressed="true">Chat</button><button type="button" class="chip" data-m="audio" aria-pressed="false">Vocal</button><button type="button" class="chip" data-m="video" aria-pressed="false">Vidéo</button></div>
+          <label class="f">Genre recherché</label>
+          <div class="chips" id="rGen"><button type="button" class="chip" data-g="homme" aria-pressed="false">Homme</button><button type="button" class="chip" data-g="femme" aria-pressed="false">Femme</button><button type="button" class="chip" data-g="" aria-pressed="false">Tous</button></div>
+          <label class="f">Âge</label>
+          <div class="rage"><input id="rMin" type="number" min="18" max="99" placeholder="Min"><span>à</span><input id="rMax" type="number" min="18" max="99" placeholder="Max"></div>
+          <label class="f" for="rCountry">Pays</label>
+          <select id="rCountry"></select>
+          <label class="chk"><input id="rOnline" type="checkbox" checked><span>Uniquement les membres en ligne</span></label>
+          <label class="chk"><input id="rVer" type="checkbox"><span>Profils vérifiés uniquement</span></label>
+          <p class="rcost" id="rCost"></p>
+          <button class="btn pink lg" id="rGo" type="button">Lancer et attendre</button>
+        </div>
+      </div>
+    </section>
     <section class="view" id="v-shop" hidden>
       <h1>Mes pièces</h1>
       <p class="lead">Vous avez <b id="shopcoins">0</b> pièces.</p>
@@ -755,24 +834,22 @@ footer.ft .sp{flex:1}
       <div class="panel" style="margin-bottom:8px">
         <ul class="price" id="priceList"></ul>
       </div>
-      <div class="h2" style="margin-top:0">Premium</div>
-      <div class="panel premium" style="margin-bottom:20px">
-        <h2 style="font-size:1.15rem;margin-bottom:6px">Passez premium</h2>
-        <ul class="price"><li><span>Salon audio, Salons webcam et Salon VIP</span><b>Inclus</b></li><li><span>Soirée +18 Premium, photos et vidéos gratuites</span><b>Inclus</b></li><li><span>Badge couronne sur votre profil</span><b>Inclus</b></li></ul>
-        <p id="premstat" style="color:var(--muted);margin:10px 0"></p>
-        <div class="row"><button class="btn pink" disabled>Bientôt disponible</button><button class="btn ghost sm" id="premtest">Activer 7 jours (test)</button></div>
+      <div class="offer" id="offer" hidden></div>
+      <div class="h2" style="margin-top:0">Pièces</div>
+      <div class="packs" id="packsBox"></div>
+      <div class="h2">Premium</div>
+      <p class="lead" id="premstat" style="margin-bottom:12px"></p>
+      <div class="packs" id="plansBox"></div>
+      <div class="panel premium" style="margin:14px 0 8px">
+        <h2 style="font-size:1.05rem;margin-bottom:6px">Ce que le premium débloque</h2>
+        <ul class="price" id="premPerks"></ul>
       </div>
-      <div class="h2">Recharger</div>
-      <div class="packs">
-        <div class="pack"><div class="n">20</div><div class="u">pièces</div><button class="btn ghost" disabled>Bientôt disponible</button></div>
-        <div class="pack hot"><div class="n">60</div><div class="u">pièces</div><button class="btn pink" disabled>Bientôt disponible</button></div>
-        <div class="pack"><div class="n">150</div><div class="u">pièces</div><button class="btn ghost" disabled>Bientôt disponible</button></div>
-      </div>
-      <p class="msg">Le paiement en ligne n’est pas encore ouvert.</p>
+      <p class="msg" id="payMsg"></p>
       <div class="panel" id="testbox" style="margin-top:20px">
         <h2 style="font-size:1.05rem;margin-bottom:6px">Mode test</h2>
         <p style="color:var(--muted);margin-bottom:12px">Ajoute 20 pièces gratuitement pendant la phase de test du site.</p>
         <button class="btn ghost sm" id="recharge">Recharger +20 (test)</button>
+        <button class="btn ghost sm" id="premtest">Activer 7 jours premium (test)</button>
       </div>
     </section>
   </div>
@@ -815,7 +892,7 @@ var $ = function(i){return document.getElementById(i)};
 var sb = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 var me=null, profile=null, blocked={}, view="home", currentRoom="general", openWith=null;
 var msgQueue=Promise.resolve(), chatChannel=null, dmChannel=null, beat=null, authMode="up";
-var PRICE={adult_photo_cost:4,adult_video_cost:6,dm_unlock_cost:3,photo_cost:2,video_cost:3,voice_cost:1,call_voice_cost:3,call_video_cost:5,random_cost:2,daily_bonus:1,test_recharge_enabled:1};
+var PRICE={adult_daily_limit:5,adult_photo_cost:4,adult_video_cost:6,dm_unlock_cost:3,photo_cost:2,video_cost:3,voice_cost:1,call_voice_cost:3,call_video_cost:5,random_cost:2,daily_bonus:1,test_recharge_enabled:1};
 var formInt = new Set(), filterInt = new Set(), filterGender = "";
 
 var GENDER={homme:"Homme",femme:"Femme",autre:"Autre"};
@@ -924,21 +1001,21 @@ async function loadPricing(){
   (r.data||[]).forEach(function(x){PRICE[x.key]=x.value});
 }
 function refreshTexts(){
-  $("msgsLead").textContent="Vos conversations privées. Avec une personne du même genre, c’est gratuit. Avec l’autre genre, l’ouverture d’une conversation coûte "+pl(PRICE.dm_unlock_cost)+", puis les messages sont illimités.";
+  $("msgsLead").textContent="Vos conversations privées. Écrire à un homme est gratuit. Ouvrir une conversation avec une femme coûte "+pl(PRICE.dm_unlock_cost)+", puis les messages sont illimités.";
   var ul=$("priceList"); ul.innerHTML="";
   var rows=[["Messages dans les chambres","Gratuit"],
-    ["Conversation privée avec une personne du même genre","Gratuit"],
-    ["Ouvrir une conversation avec l’autre genre (une fois, messages illimités ensuite)",pl(PRICE.dm_unlock_cost)],
-    ["Rencontre aléatoire avec une personne de l’autre genre (conversation ouverte d’office)",pl(PRICE.random_cost)],
+    ["Conversation privée avec un homme","Gratuit"],
+    ["Ouvrir une conversation avec une femme (une fois, messages illimités ensuite)",pl(PRICE.dm_unlock_cost)],
+    ["Rencontre aléatoire sans filtre de genre","Gratuit"],["Rencontre aléatoire avec filtre de genre (homme ou femme)",pl(PRICE.random_cost)],
     ["Répondre à quelqu’un qui vous a écrit en premier","Gratuit"],
     ["Envoyer une photo en message privé",pl(PRICE.photo_cost)],
     ["Envoyer une vidéo en message privé (60 s max)",pl(PRICE.video_cost)],
     ["Envoyer un message vocal (60 s max)",pl(PRICE.voice_cost)],
     ["Photo / vidéo dans la Soirée +18",pl(PRICE.adult_photo_cost)+" / "+pl(PRICE.adult_video_cost)],
     ["Photo / vidéo dans la Soirée +18 Premium","Gratuit"],
-    ["Appel vocal avec une personne de l’autre genre",pl(PRICE.call_voice_cost)],
-    ["Appel vidéo avec une personne de l’autre genre",pl(PRICE.call_video_cost)],
-    ["Appel avec une personne du même genre","Gratuit"]];
+    ["Appel vocal avec une femme",pl(PRICE.call_voice_cost)],
+    ["Appel vidéo avec une femme",pl(PRICE.call_video_cost)],
+    ["Appel avec un homme","Gratuit"]];
   if(PRICE.daily_bonus>0) rows.push(["Bonus de connexion chaque jour","+"+pl(PRICE.daily_bonus)]);
   rows.forEach(function(r){var li=el("li"); li.appendChild(el("span",null,r[0])); li.appendChild(el("b",null,r[1])); ul.appendChild(li)});
   $("testbox").hidden=(PRICE.test_recharge_enabled!==1); $("premtest").hidden=(PRICE.test_recharge_enabled!==1);
@@ -1062,7 +1139,7 @@ var LEGAL={
     "<h3>2. Accès et compte</h3>"+para("Pour utiliser le service, vous devez avoir 18 ans ou plus et créer un compte avec une adresse e-mail valide. Vous êtes responsable de votre mot de passe et de l’activité de votre compte. Un compte est strictement personnel.")+
     "<h3>3. Règles de conduite</h3>"+para("Il est interdit de :")+lst(["usurper l’identité d’une autre personne, ou mentir sur son âge, son genre ou sa photo (les faux profils sont supprimés) ;","harceler, menacer, insulter ou discriminer un membre ;","publier ou envoyer des contenus sexuellement explicites, violents, haineux ou illégaux ;","échanger avec une personne mineure ou chercher à le faire ;","faire de la publicité, de la prospection ou proposer des arnaques ;","collecter les données des autres membres ou contourner les protections du service."])+
     "<h3>4. Signalement et modération</h3>"+para("Chaque membre peut signaler un profil ou une conversation et bloquer un autre membre. L’éditeur peut supprimer un contenu, suspendre ou supprimer un compte qui ne respecte pas ces règles, sans préavis en cas de manquement grave.")+
-    "<h3>5. Pièces virtuelles</h3>"+para("Les messages dans les chambres sont gratuits. Les pièces permettent d’ouvrir des conversations privées avec les membres de l’autre genre et d’envoyer des photos. Elles n’ont aucune valeur monétaire et ne peuvent pas être échangées contre de l’argent. Les conditions des futurs achats seront précisées avant tout paiement.")+
+    "<h3>5. Pièces virtuelles</h3>"+para("Les messages dans les chambres sont gratuits. Les pièces permettent d’ouvrir des conversations privées avec les femmes, filtrer la rencontre aléatoire par genre et envoyer des photos. Elles n’ont aucune valeur monétaire et ne peuvent pas être échangées contre de l’argent. Les conditions des futurs achats seront précisées avant tout paiement.")+
     "<h3>6. Responsabilité</h3>"+para("Les membres sont seuls responsables des contenus qu’ils publient. Soyez prudent : ne communiquez jamais d’informations bancaires ni votre adresse à une personne rencontrée en ligne.")+
     "<h3>7. Données personnelles</h3>"+para("Le traitement de vos données est décrit dans la politique de confidentialité.")+
     "<h3>8. Droit applicable</h3>"+para("Les présentes conditions sont soumises au droit français.")],
@@ -1153,6 +1230,55 @@ async function loadProfile(){
   var r=await sb.from("profiles").select("*").eq("id",me.id).maybeSingle();
   profile=r.data; renderHeader(); return profile;
 }
+var shopLoaded=false;
+function eur(c){return (c/100).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €"}
+async function loadShop(){
+  var pk=await sb.from("packs").select("*").order("position"), pl2=await sb.from("plans").select("*").order("position");
+  var fp=await sb.rpc("first_purchase_open"), first=!!fp.data, pct=PRICE.first_purchase_bonus_pct||0;
+  var of=$("offer"); of.hidden=!(first&&pct>0);
+  of.textContent="Offre de bienvenue : +"+pct+" % de pièces en plus sur votre premier achat.";
+  var box=$("packsBox"); box.innerHTML="";
+  (pk.data||[]).forEach(function(p){
+    var c=el("div","pack"+(p.hot?" hot":"")); if(p.hot) c.appendChild(el("div","tag","Le plus populaire"));
+    c.appendChild(el("div","lbl",p.label));
+    var extra=first?Math.floor(p.coins*pct/100):0, tot=p.coins+p.bonus+extra;
+    c.appendChild(el("div","n",String(tot))); c.appendChild(el("div","u","pièces"));
+    if(p.bonus+extra>0) c.appendChild(el("div","gift","dont "+(p.bonus+extra)+" offertes"));
+    c.appendChild(el("div","pr",eur(p.price_cents)));
+    c.appendChild(el("div","per",(p.price_cents/tot/100*100).toFixed(1).replace(".",",")+" c la pièce"));
+    var b=el("button","btn "+(p.hot?"pink":"ghost"),"Acheter"); b.type="button"; b.onclick=function(){buy("pack",p.id)}; c.appendChild(b); box.appendChild(c);
+  });
+  var pb=$("plansBox"); pb.innerHTML=""; var plans=pl2.data||[], base=plans.length?plans[0].price_cents/plans[0].months:0;
+  plans.forEach(function(p){
+    var c=el("div","pack"+(p.hot?" hot":"")); if(p.hot) c.appendChild(el("div","tag","Meilleur choix"));
+    c.appendChild(el("div","lbl","Premium "+p.label));
+    c.appendChild(el("div","pr",eur(p.price_cents)));
+    c.appendChild(el("div","per",eur(Math.round(p.price_cents/p.months))+" par mois"));
+    var save=base?Math.round(100-(p.price_cents/p.months)/base*100):0;
+    if(save>0) c.appendChild(el("div","gift","Économisez "+save+" %"));
+    var b=el("button","btn "+(p.hot?"pink":"ghost"),"Choisir"); b.type="button"; b.onclick=function(){buy("plan",p.id)}; c.appendChild(b); pb.appendChild(c);
+  });
+  var pp=$("premPerks"); pp.innerHTML="";
+  [["Salon audio, Salons webcam et Salon VIP","Inclus"],["Soirée +18 Premium et ses salons thématiques","Inclus"],["Photos et vidéos gratuites dans les salons +18 Premium","Inclus"],["Photos et vidéos sans limite par jour","Inclus"],["Pièces offertes chaque mois",pl(PRICE.premium_monthly_coins||30)],["Bonus quotidien doublé","Inclus"],["Badge couronne sur votre profil","Inclus"]].forEach(function(r){
+    var li=el("li"); li.appendChild(el("span",null,r[0])); li.appendChild(el("b",null,r[1])); pp.appendChild(li);
+  });
+  shopLoaded=true;
+}
+async function buy(kind,ref){
+  if(PRICE.payments_enabled!==1){
+    gateModal("Paiement bientôt ouvert","Le paiement en ligne n’est pas encore activé sur ce site. Revenez très vite !","Compris",function(){}); return;
+  }
+  $("payMsg").textContent="Redirection vers le paiement sécurisé…";
+  try{
+    var sess=(await sb.auth.getSession()).data.session;
+    var r=await fetch("/api/checkout",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+sess.access_token},body:JSON.stringify({kind:kind,ref:ref})});
+    var d=await r.json(); if(!r.ok||!d.url) throw new Error(d.error||"Paiement indisponible");
+    location.href=d.url;
+  }catch(e){ $("payMsg").textContent="Erreur : "+e.message }
+}
+(function(){
+  if(/[?&]paid=1/.test(location.search)){ setTimeout(function(){ toast("Merci ! Vos pièces arrivent dans quelques secondes."); if(me) setTimeout(loadProfile,3000) },1500); history.replaceState(null,"",location.pathname) }
+})();
 function premText(){
   var e=$("premstat"); if(!e||!profile) return;
   e.textContent=isPrem(profile)?"Premium actif jusqu’au "+new Date(profile.premium_until).toLocaleDateString("fr-FR")+".":"Vous n’êtes pas premium.";
@@ -1247,23 +1373,24 @@ function buildNav(){
       var b=el("button","nv"); b.type="button"; b.setAttribute("data-v",n[0]);
       b.innerHTML=svg(ICON[n[2]||n[0]])+"<span>"+n[1]+"</span>"+(n[0]==="msgs"?'<span class="badge bd" hidden></span>':"");
       if(n[0]==="rnd") b.classList.add("nvr");
-      b.onclick=function(){ if(n[0]==="me") showProfileForm(true); else if(n[0]==="rnd") randomMeet(); else go(n[0]) };
+      b.onclick=function(){ if(n[0]==="me") showProfileForm(true); else go(n[0] === "rnd" ? "random" : n[0]) };
       box.appendChild(b);
     });
   });
 }
-var VIEWS=["home","rooms","room","members","msgs","shop"];
+var VIEWS=["home","rooms","room","members","msgs","shop","random"];
 function go(v){
   view=v; if(v!=="room") trackRoom(null);
   VIEWS.forEach(function(k){$("v-"+k).hidden=(k!==v)});
-  var key=(v==="room")?"rooms":v;
+  var key=(v==="room")?"rooms":(v==="random")?"rnd":v;
   document.querySelectorAll(".nv[data-v]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-v")===key)});
   window.scrollTo(0,0); leftState();
   if(v==="home") renderHome();
   if(v==="rooms") renderRooms();
   if(v==="members") search();
   if(v==="msgs") showInbox();
-  if(v==="shop") $("shopcoins").textContent=profile?profile.coins:0;
+  if(v==="random") rndOpen(); if(v!=="random"&&rState.searching) rndStop();
+  if(v==="shop"){ $("shopcoins").textContent=profile?profile.coins:0; loadShop() }
 }
 document.addEventListener("click",function(e){
   var b=e.target.closest&&e.target.closest("[data-go]"); if(b) go(b.getAttribute("data-go"));
@@ -1313,7 +1440,7 @@ function msgNode(m){
     bx.appendChild(me2);
     if(!mine) bx.appendChild(el("span","hint","Touchez pour afficher"));
     sb.storage.from("room").createSignedUrl(m.image_path,3600).then(function(x){if(x.data) me2.src=x.data.signedUrl});
-  }else bx.appendChild(el("span",null,m.body));
+  }else{ var bt=el("span",null,m.body); bx.appendChild(bt); if(!mine) addTranslate(bx,bt,m.body,m.created_at) }
   bx.appendChild(el("span","tm",hhmm(m.created_at)));
   if(!mine) d.appendChild(av);
   d.appendChild(bx); return d;
@@ -1374,7 +1501,7 @@ async function sendRoomMedia(blob,ext,type,kind){
   var r=await sb.rpc("send_room_media",{p_room:currentRoom,p_path:path,p_kind:kind});
   if(r.error){
     var t=r.error.message;
-    rmNote(/pièces/.test(t)?"Pas assez de pièces ("+pl(mediaCost(kind,currentRoom))+").":/interdits/.test(t)?"Les photos et vidéos sont interdites dans ce salon.":/Vérification/.test(t)?"Vérification d’âge requise.":/premium/.test(t)?"Salon réservé aux membres premium.":/Trop rapide/.test(t)?"Doucement : vous envoyez trop vite.":"Erreur : "+t,true);
+    rmNote(/pièces/.test(t)?"Pas assez de pièces ("+pl(mediaCost(kind,currentRoom))+").":/interdits/.test(t)?"Les photos et vidéos sont interdites dans ce salon.":/Vérification/.test(t)?"Vérification d’âge requise.":/Limite/.test(t)?"Limite atteinte : "+PRICE.adult_daily_limit+" photos ou vidéos par jour dans ce salon. Passez premium pour en envoyer sans limite.":/premium/.test(t)?"Salon réservé aux membres premium.":/Trop rapide/.test(t)?"Doucement : vous envoyez trop vite.":"Erreur : "+t,true);
     return false;
   }
   rmNote(""); loadProfile(); return true;
@@ -1444,7 +1571,7 @@ function setJoinUi(joined){
   var r=roomById(currentRoom);
   $("joinbar").hidden=joined; $("rsend").hidden=!joined;
   if(joined){ $("quick").hidden=quickSent }else $("quick").hidden=true;
-  $("jointxt").textContent="Vous regardez « "+r.name+" ». Rejoignez la chambre pour apparaître en ligne et pouvoir écrire."+(r.adult?" Photo : "+costTxt(mediaCost("image",r.id))+", vidéo : "+costTxt(mediaCost("video",r.id))+".":"");
+  $("jointxt").textContent="Vous regardez « "+r.name+" ». Rejoignez la chambre pour apparaître en ligne et pouvoir écrire."+(r.adult?" Photo : "+costTxt(mediaCost("image",r.id))+", vidéo : "+costTxt(mediaCost("video",r.id))+(r.prem?", sans limite.":", limité à "+PRICE.adult_daily_limit+" médias par jour."):"");
 }
 function joinRoom(){
   joinedRoom=currentRoom; joinedSet[currentRoom]=1; trackRoom(currentRoom); setJoinUi(true); updateCounts();
@@ -1512,12 +1639,12 @@ function renderLeft(){
     }else box.appendChild(el("div","lg",g));
     if(!open) return;
     var main=rs.filter(function(r){return !r.sub}), subs=rs.filter(function(r){return r.sub});
-    function row(r,ind){
+    function row(r,ind,label){
       var locked=(r.prem&&!isPrem(profile))||(r.adult&&!(profile&&profile.verified));
       var b=el("button","lr"+(ind?" ind":"")+(view==="room"&&currentRoom===r.id?" on":"")); b.type="button"; b.setAttribute("data-r",r.id);
       var d=el("span","ri"); d.style.background="linear-gradient(135deg,"+r.c[0]+","+r.c[1]+")"; d.style.boxShadow="0 0 8px "+r.c[0];
       b.appendChild(d);
-      var t=el("span","n"); t.appendChild(el("span",null,(ind&&r.short)||r.name));
+      var t=el("span","n"); t.appendChild(el("span",null,label||(ind&&r.short)||r.name));
       if(r.prem&&locked&&!ind) t.appendChild(el("small","sub","Réservé aux membres premium"));
       if(r.adult&&locked&&!ind) t.appendChild(el("small","sub","Vérification d’âge requise"));
       b.appendChild(t);
@@ -1528,13 +1655,20 @@ function renderLeft(){
     main.forEach(function(r){
       var kids=subs.filter(function(k){return k.sub===r.id});
       if(!kids.length){box.appendChild(row(r,false)); return}
-      var open2=!!q||!!lgOpen["d_"+r.id];
-      var w=el("div","lrw"), rr=row(r,false); w.appendChild(rr);
-      var ch=el("button","chev"); ch.type="button"; ch.setAttribute("aria-label",open2?"Replier les salons":"Déplier les salons"); ch.setAttribute("aria-expanded",open2);
-      ch.innerHTML=svg(open2?'<path d="M6 9l6 6 6-6"/>':'<path d="M9 6l6 6-6 6"/>');
-      ch.onclick=function(){lgOpen["d_"+r.id]=!lgOpen["d_"+r.id]; renderLeft()};
-      w.appendChild(ch); box.appendChild(w);
-      if(open2) kids.forEach(function(k){box.appendChild(row(k,true))});
+      var inside=(currentRoom===r.id||kids.some(function(k){return k.id===currentRoom}))&&view==="room";
+      var open2=!!q||!!lgOpen["d_"+r.id]||inside;
+      var locked0=(r.prem&&!isPrem(profile))||(r.adult&&!(profile&&profile.verified));
+      var hd=el("button","lr dd"+(open2?" open":"")); hd.type="button"; hd.setAttribute("aria-expanded",open2);
+      var d3=el("span","ri"); d3.style.background="linear-gradient(135deg,"+r.c[0]+","+r.c[1]+")"; d3.style.boxShadow="0 0 8px "+r.c[0]; hd.appendChild(d3);
+      var tt=el("span","n"); tt.appendChild(el("span",null,r.name));
+      if(r.prem&&locked0) tt.appendChild(el("small","sub","Réservé aux membres premium"));
+      else if(r.adult&&locked0) tt.appendChild(el("small","sub","Vérification d’âge requise"));
+      hd.appendChild(tt);
+      if(locked0) hd.insertAdjacentHTML("beforeend",svg('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>'));
+      hd.insertAdjacentHTML("beforeend",svg(open2?'<path d="M6 9l6 6 6-6"/>':'<path d="M9 6l6 6-6 6"/>'));
+      hd.onclick=function(){lgOpen["d_"+r.id]=!open2; renderLeft()};
+      box.appendChild(hd);
+      if(open2){ box.appendChild(row(r,true,"Salon principal")); kids.forEach(function(k){box.appendChild(row(k,true))}) }
     });
   });
   updateCounts();
@@ -1598,7 +1732,7 @@ var quickSent=false;
 $("ltR").onclick=function(){openRoom(currentRoom||"general")};
 $("ltP").onclick=function(){go("msgs")};
 $("lq").addEventListener("input",renderLeft);
-$("rndSide").onclick=function(){ if(view!=="members") filterGender=filterGender; randomMeet() };
+$("rndSide").onclick=function(){go("random")};
 $("ucme").onclick=function(){showProfileForm(true)};
 $("ucshop").onclick=function(){go("shop")};
 $("uclogout").onclick=function(){logout()};
@@ -1632,6 +1766,143 @@ function renderStage(box){
 $("rq").addEventListener("input",function(){clearTimeout(rqT); rqT=setTimeout(renderRight,150)});
 $("rfilt").onclick=function(){go("members")};
 DESK.addEventListener&&DESK.addEventListener("change",function(){ if(me&&profile){renderLeft(); loadRecent(); renderRight()} });
+
+
+/* ---------- chat aléatoire (page dédiée) ---------- */
+var rState={mode:"chat",gender:"",searching:false,timer:null,tries:0};
+function rndSyncChips(){
+  $("rMode").querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-m")===rState.mode)});
+  $("rGen").querySelectorAll(".chip").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-g")===rState.gender)});
+  var base=rState.gender===""?"Rencontre aléatoire gratuite. Choisir un genre coûte "+pl(PRICE.random_cost)+".":"Cette rencontre coûte "+pl(PRICE.random_cost)+" (filtre de genre).";
+  var extra=rState.mode==="audio"?" Appel vocal ensuite : "+pl(PRICE.call_voice_cost)+" si la personne est une femme, gratuit sinon.":rState.mode==="video"?" Appel vidéo ensuite : "+pl(PRICE.call_video_cost)+" si la personne est une femme, gratuit sinon.":"";
+  $("rCost").textContent=base+extra+" Rien n’est débité si personne ne correspond.";
+  var ch=$("rchips"); ch.innerHTML="";
+  [rState.mode==="chat"?"Chat":rState.mode==="audio"?"Vocal":"Vidéo",rState.gender==="homme"?"Hommes":rState.gender==="femme"?"Femmes":"Tous les genres",($("rMin").value||$("rMax").value)?"Âge "+($("rMin").value||"18")+"–"+($("rMax").value||"99"):"Tous les âges",$("rCountry").value?COUNTRY_LABEL[$("rCountry").value]:"Partout"].forEach(function(t){ch.appendChild(el("span",null,t))});
+}
+function rndOpen(){
+  if(!profile) return;
+  fillAvatar($("radarav"),profile.avatar_path,profile.pseudo);
+  if(!rState.init){ rState.init=true; rState.gender={homme:"homme",femme:"femme"}[profile.looking_for]||""; fillCountries($("rCountry"),"Tous les pays") }
+  $("rOn").textContent=Object.keys(presState).length+" en ligne";
+  rndSyncChips();
+}
+function rndStop(msg){
+  clearTimeout(rState.timer); rState.searching=false; $("radar").classList.remove("go");
+  $("rGo").textContent="Lancer et attendre"; $("rGo").classList.add("pink");
+  if(msg) $("rstat").textContent=msg;
+}
+async function rndTry(){
+  if(!rState.searching) return;
+  var r=await sb.rpc("random_match",{p_gender:rState.gender||null,p_min:parseInt($("rMin").value,10)||null,p_max:parseInt($("rMax").value,10)||null,p_country:$("rCountry").value||null,p_city:null,p_online:$("rOnline").checked,p_verified:$("rVer").checked});
+  if(!rState.searching) return;
+  if(r.error){ rndStop(r.error.message.indexOf("pièces")>-1?"Pas assez de pièces : "+pl(PRICE.random_cost)+" pour cette rencontre.":"Erreur : "+r.error.message); return }
+  if(r.data){
+    rndStop("Rencontre trouvée !"); await loadProfile();
+    var pr=await sb.from("public_profiles").select("*").eq("id",r.data).maybeSingle();
+    if(pr.data){ profCache[pr.data.id]=pr.data; openMember(pr.data,true); if(rState.mode!=="chat") setTimeout(function(){callProfile(pr.data,rState.mode)},600) }
+    return;
+  }
+  rState.tries++;
+  if(rState.tries>=10){ rndStop("Personne ne correspond pour le moment. Élargissez vos filtres ou réessayez."); return }
+  $("rstat").textContent="Recherche en cours… personne pour l’instant, on continue.";
+  rState.timer=setTimeout(rndTry,6000);
+}
+function rndStart(){
+  if(rState.searching){ rndStop("Recherche arrêtée."); return }
+  rState.searching=true; rState.tries=0; $("radar").classList.add("go");
+  $("rGo").textContent="Arrêter la recherche"; $("rGo").classList.remove("pink");
+  $("rstat").textContent="Recherche en cours…"; rndTry();
+}
+$("rMode").addEventListener("click",function(e){var b=e.target.closest(".chip"); if(!b) return; rState.mode=b.getAttribute("data-m"); rndSyncChips()});
+$("rGen").addEventListener("click",function(e){var b=e.target.closest(".chip"); if(!b) return; rState.gender=b.getAttribute("data-g"); rndSyncChips()});
+["rMin","rMax","rCountry"].forEach(function(i){$(i).addEventListener("input",rndSyncChips); $(i).addEventListener("change",rndSyncChips)});
+$("rGo").onclick=rndStart;
+
+
+/* ---------- langue, traduction automatique, son ---------- */
+var LANGS=[["fr","Français","fr"],["en","English","gb"],["es","Español","es"],["de","Deutsch","de"],["it","Italiano","it"],["pt","Português","pt"],["ar","العربية","ma"],["tr","Türkçe","tr"],["ru","Русский","ru"],["nl","Nederlands","nl"],["pl","Polski","pl"],["ro","Română","ro"],["zh","中文","cn"],["ja","日本語","jp"]];
+var lsGet=function(k,d){try{var v=localStorage.getItem(k); return v===null?d:v}catch(e){return d}};
+var lsSet=function(k,v){try{localStorage.setItem(k,v)}catch(e){}};
+var myLang=lsGet("cl_lang",(navigator.language||"fr").slice(0,2).toLowerCase());
+if(!LANGS.some(function(l){return l[0]===myLang})) myLang="fr";
+var autoTr=lsGet("cl_auto","1")==="1", soundOn=lsGet("cl_sound","1")==="1";
+var trCache={};
+function langFlag(code){var l=LANGS.filter(function(x){return x[0]===code})[0]||LANGS[0]; var i=document.createElement("img"); i.className="fl"; i.alt=l[1]; i.onerror=function(){var t=document.createElement("b"); t.textContent=l[0].toUpperCase(); t.style.fontSize=".75rem"; if(i.parentNode) i.replaceWith(t)}; i.src="https://flagcdn.com/w20/"+l[2]+".png"; return i}
+/* sons : bips générés par le navigateur, aucun fichier */
+var actx=null, ringT=null;
+function tone(f,d,t0,v){
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)(); if(actx.state==="suspended") actx.resume();
+    var o=actx.createOscillator(), g=actx.createGain(), t=actx.currentTime+(t0||0);
+    o.type="sine"; o.frequency.value=f; g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(v||0.12,t+0.02); g.gain.exponentialRampToValueAtTime(0.0001,t+d);
+    o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t+d+0.05);
+  }catch(e){}
+}
+function ping(){ if(!soundOn) return; tone(880,.14,0); tone(1175,.2,.12) }
+function startRing(){ stopRing(); if(!soundOn) return; function r(){tone(660,.25,0,.18);tone(880,.25,.3,.18)} r(); ringT=setInterval(r,1800) }
+function stopRing(){ clearInterval(ringT); ringT=null }
+/* traduction : navigateur (gratuit) si disponible, sinon serveur /api/translate */
+async function translateText(text){
+  var key=myLang+"|"+text; if(trCache[key]) return trCache[key];
+  var out=null;
+  try{
+    if(self.LanguageDetector&&self.Translator){
+      var det=await (await LanguageDetector.create()).detect(text), src=det&&det[0]&&det[0].detectedLanguage;
+      if(src===myLang) out={same:true};
+      else if(src&&(await Translator.availability({sourceLanguage:src,targetLanguage:myLang}))!=="unavailable"){
+        var tr=await Translator.create({sourceLanguage:src,targetLanguage:myLang}); out={text:await tr.translate(text),src:src};
+      }
+    }
+  }catch(e){ out=null }
+  if(!out){
+    var sess=(await sb.auth.getSession()).data.session; if(!sess) return null;
+    var r=await fetch("/api/translate",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+sess.access_token},body:JSON.stringify({text:text,target:myLang})});
+    if(!r.ok) return null;
+    var d=await r.json(); out=(d.detected===myLang||d.text===text)?{same:true}:{text:d.text,src:d.detected};
+  }
+  trCache[key]=out; return out;
+}
+function addTranslate(bx,textEl,text,ts){
+  if(!text||text.length<2) return;
+  var btn=el("button","trl","Traduire"); btn.type="button"; var shown=false, tEl=null;
+  async function run(){
+    if(shown){ shown=false; if(tEl) tEl.remove(); textEl.style.display=""; btn.textContent="Traduire"; return }
+    btn.textContent="Traduction…";
+    var r=await translateText(text);
+    if(!r){ btn.textContent="Traduction indisponible"; return }
+    if(r.same){ btn.remove(); return }
+    textEl.style.display="none"; tEl=el("span","trt",r.text); textEl.parentNode.insertBefore(tEl,textEl.nextSibling);
+    shown=true; btn.textContent="Voir l’original"+(r.src?" ("+r.src+")":"");
+  }
+  btn.onclick=run; textEl.parentNode.insertBefore(btn,textEl.nextSibling);
+  if(autoTr&&ts&&Date.now()-new Date(ts).getTime()<120000) run();   /* auto seulement pour les messages en direct */
+}
+function renderTools(){
+  document.querySelectorAll("[data-tools]").forEach(function(box){
+    box.innerHTML="";
+    var lb=el("button",null); lb.type="button"; lb.setAttribute("aria-label","Langue et traduction"); lb.title="Langue et traduction"; lb.appendChild(langFlag(myLang)); lb.onclick=function(e){e.stopPropagation(); langMenu(lb)};
+    var sb2=el("button",soundOn?null:"off"); sb2.type="button"; sb2.setAttribute("aria-label",soundOn?"Couper le son":"Activer le son"); sb2.title=soundOn?"Couper le son":"Activer le son";
+    sb2.innerHTML=svg(soundOn?'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/>':'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/>');
+    sb2.onclick=function(){ soundOn=!soundOn; lsSet("cl_sound",soundOn?"1":"0"); if(!soundOn) stopRing(); else ping(); renderTools() };
+    box.appendChild(lb); box.appendChild(sb2);
+  });
+}
+function closeLangMenu(){var p=document.getElementById("langpop"); if(p) p.remove()}
+function langMenu(anchor){
+  if(document.getElementById("langpop")){closeLangMenu();return}
+  var p=el("div","langpop"); p.id="langpop"; p.appendChild(el("h4",null,"Ma langue"));
+  LANGS.forEach(function(l){
+    var b=el("button","lo"+(l[0]===myLang?" on":"")); b.type="button"; b.appendChild(langFlag(l[0])); b.appendChild(document.createTextNode(l[1]));
+    b.onclick=function(){ myLang=l[0]; lsSet("cl_lang",myLang); closeLangMenu(); renderTools(); toast("Les messages seront traduits en "+l[1]) };
+    p.appendChild(b);
+  });
+  var sw=el("label","sw"), cb=document.createElement("input"); cb.type="checkbox"; cb.checked=autoTr; cb.style.margin="0";
+  cb.onchange=function(){autoTr=cb.checked; lsSet("cl_auto",autoTr?"1":"0")};
+  sw.appendChild(cb); sw.appendChild(el("span",null,"Traduire automatiquement les nouveaux messages")); p.appendChild(sw);
+  document.body.appendChild(p);
+  var r=anchor.getBoundingClientRect(); p.style.left=Math.max(8,Math.min(r.left,innerWidth-250))+"px"; p.style.top=(r.bottom+6)+"px";
+}
+document.addEventListener("click",function(e){var p=document.getElementById("langpop"); if(p&&!p.contains(e.target)) p.remove()});
 
 /* ---------- membres + filtres ---------- */
 function clean(s){return s.replace(/[%_\\,()*]/g,"").trim()}
@@ -1682,10 +1953,9 @@ function syncGenderChips(){
 function rndInfo(){
   if(!profile) return;
   var c=pl(PRICE.random_cost), txt;
-  if(filterGender&&filterGender===profile.gender) txt="Gratuit : vous cherchez des personnes du même genre que vous.";
-  else if(filterGender) txt=c+" par rencontre.";
-  else txt=c+" si la personne tirée est d’un autre genre que vous, gratuit sinon.";
-  $("rndHomeTxt").textContent=(filterGender&&filterGender===profile.gender?"Gratuit":pl(PRICE.random_cost)+" si la personne est de l’autre genre")+" · la conversation s’ouvre tout de suite.";
+  if(filterGender) txt=c+" par rencontre avec un filtre de genre.";
+  else txt="Gratuit sans filtre de genre ("+c+" si vous choisissez homme ou femme).";
+  $("rndHomeTxt").textContent=(filterGender?pl(PRICE.random_cost):"Gratuit")+" sans filtre · "+pl(PRICE.random_cost)+" avec un filtre de genre";
   $("rndTxt").textContent=txt+" La conversation est ouverte d’office, puis vous écrivez autant que vous voulez. Vous ne tombez que sur des membres qui cherchent votre genre, selon vos filtres.";
 }
 async function randomMeet(){
@@ -1695,13 +1965,13 @@ async function randomMeet(){
     p_country:$("fco").value||null, p_city:clean($("fc").value)||null, p_online:$("fon").checked, p_verified:$("fver").checked
   });
   btns.forEach(function(b){b.disabled=false});
-  if(r.error){toast(r.error.message.indexOf("pièces")>-1?"Pas assez de pièces ("+pl(PRICE.random_cost)+" pour une rencontre avec l’autre genre).":"Erreur : "+r.error.message);return}
+  if(r.error){toast(r.error.message.indexOf("pièces")>-1?"Pas assez de pièces ("+pl(PRICE.random_cost)+" pour une rencontre avec filtre de genre).":"Erreur : "+r.error.message);return}
   if(!r.data){toast("Personne ne correspond pour l’instant. Élargissez vos filtres.");return}
   await loadProfile();
   var pr=await sb.from("public_profiles").select("*").eq("id",r.data).maybeSingle();
   if(pr.data){profCache[pr.data.id]=pr.data; openMember(pr.data,true)} else toast("Profil introuvable");
 }
-$("rndGo").onclick=randomMeet; $("rndHome").onclick=randomMeet;
+$("rndGo").onclick=function(){go("random")}; $("rndHome").onclick=function(){go("random")};
 
 function report(p){
   var box=$("modalbox"); box.className="modal"; box.innerHTML="";
@@ -1754,7 +2024,7 @@ function openProfilePanel(p,rnd){
   box.appendChild(body);
   var foot=el("div","rpf");
   var wr=el("button","btn lg","Écrire à "+p.pseudo); wr.type="button"; wr.onclick=function(){closeProfilePanel(); openThread(p)}; foot.appendChild(wr);
-  var cross=profile&&p.gender&&p.gender!==profile.gender;
+  var cross=p.gender==='femme';
   var g2=el("div","rpg");
   [["audio","Audio",'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',cross?PRICE.call_voice_cost:0],
    ["video","Vidéo",'<rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="M15.5 10.5l6-3v9l-6-3z"/>',cross?PRICE.call_video_cost:0]].forEach(function(t){
@@ -1873,7 +2143,7 @@ async function renderThread(){
   var box=$("dmmsgs"); box.innerHTML="";
   (r.data||[]).reverse().forEach(function(m){
     var mine=m.sender===me.id, d=el("div","m"+(mine?" me":"")), bx=el("div","bx");
-    if(m.body) bx.appendChild(el("span",null,m.body));
+    if(m.body){ var dt=el("span",null,m.body); bx.appendChild(dt); if(!mine) addTranslate(bx,dt,m.body,m.created_at) }
     if(m.image_path&&m.media_kind==="audio"){
       var au=document.createElement("audio"); au.controls=true; au.preload="none"; au.className="amed";
       bx.appendChild(au);
@@ -2040,12 +2310,12 @@ async function onIncoming(c){
   if(call||c.status!=="ringing") return;
   var who=await ensureProfiles([c.caller]).then(function(){return profCache[c.caller]})||{pseudo:"Quelqu’un"};
   if(call) return;
-  call={id:c.id,kind:c.kind,other:who,incoming:true,role:"callee"};
+  call={id:c.id,kind:c.kind,other:who,incoming:true,role:"callee"}; startRing();
   callUi(true,who.pseudo,(c.kind==="video"?"Appel vidéo":"Appel vocal")+" entrant…",true,c.kind);
-  call.timer=setTimeout(function(){ if(call&&call.incoming){ callUi(false); call=null } },42000);
+  call.timer=setTimeout(function(){ if(call&&call.incoming){ stopRing(); callUi(false); call=null } },42000);
 }
 $("cacc").onclick=async function(){
-  if(!call||!call.incoming) return; var c=call; clearTimeout(c.timer);
+  stopRing(); if(!call||!call.incoming) return; var c=call; clearTimeout(c.timer);
   var r=await sb.rpc("answer_call",{p_id:c.id,p_accept:true});
   if(r.error){toast("Appel terminé");callUi(false);call=null;return}
   call=null; var ok=await callSetup(c.id,c.kind,c.other);
@@ -2058,10 +2328,12 @@ $("cmute").onclick=function(){
   t.enabled=!t.enabled; $("cmute").textContent=t.enabled?"Couper le micro":"Réactiver le micro";
 };
 $("cend").onclick=function(){
+  stopRing();
   if(call&&call.incoming){ var id=call.id; clearTimeout(call.timer); sb.rpc("answer_call",{p_id:id,p_accept:false}); call=null; callUi(false); return }
   hangup(true);
 };
 async function hangup(notify){
+  stopRing();
   var c=call; if(!c||c.ended) return; c.ended=true; clearTimeout(c.timer);
   try{ if(notify&&c.send) c.send({t:"bye"}) }catch(e){}
   try{ sb.rpc("end_call",{p_id:c.id}) }catch(e){}
@@ -2078,7 +2350,7 @@ function initCalls(){
   callSub=sb.channel("calls-"+me.id)
     .on("postgres_changes",{event:"INSERT",schema:"public",table:"calls",filter:"callee=eq."+me.id},function(p){onIncoming(p.new)})
     .on("postgres_changes",{event:"UPDATE",schema:"public",table:"calls",filter:"callee=eq."+me.id},function(p){
-      if(call&&call.incoming&&call.id===p.new.id&&p.new.status!=="ringing"){ clearTimeout(call.timer); callUi(false); call=null }
+      if(call&&call.incoming&&call.id===p.new.id&&p.new.status!=="ringing"){ stopRing(); clearTimeout(call.timer); callUi(false); call=null }
     })
     .on("postgres_changes",{event:"UPDATE",schema:"public",table:"calls",filter:"caller=eq."+me.id},function(p){
       if(call&&call.id===p.new.id&&p.new.status==="declined"){ toast(((call.other&&call.other.pseudo)||"La personne")+" a refusé l’appel. Vos pièces sont remboursées."); hangup(false) }
@@ -2094,7 +2366,7 @@ function initDm(){
     }
     await loadConvs();
     if(view==="msgs"&&!openWith) showInbox();
-    else if(m.sender!==me.id&&!(openWith&&m.sender===openWith.id)) toast("Nouveau message privé");
+    else if(m.sender!==me.id&&!(openWith&&m.sender===openWith.id)){ toast("Nouveau message privé"); ping() }
   }).subscribe();
 }
 
@@ -2120,14 +2392,14 @@ async function start(){
   screen("app"); renderLeft(); loadRecent();
   if(DESK.matches) openRoom("general"); else go("home");
   sb.rpc("claim_daily_bonus").then(async function(b){
-    if(b.data>0){await loadProfile(); toast("Bonus du jour : +"+pl(b.data))}
+    if(b.data>0){await loadProfile(); toast("Bonus : +"+pl(b.data))}
   });
   initChat(); initDm(); initCalls(); initPresence(); startRoomPolling(); refreshRooms(); loadConvs();
   if(beat) clearInterval(beat);
   sb.rpc("touch"); beat=setInterval(function(){sb.rpc("touch"); loadConvs()},60000);
 }
 (function init(){
-  setLogo(); buildNav(); fillCountries($("country"),"Choisir…"); fillCountries($("fco"),"Tous les pays");
+  setLogo(); buildNav(); renderTools(); fillCountries($("country"),"Choisir…"); fillCountries($("fco"),"Tous les pays");
   roomGroups($("lpRooms"),function(){openAuth("up")},false);
   start();
 })();

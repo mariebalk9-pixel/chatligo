@@ -1,0 +1,19 @@
+{
+  "name": "Chatligo",
+  "short_name": "Chatligo",
+  "description": "Chat en ligne gratuit, chambres de discussion et rencontres entre adultes (18+).",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "fr",
+  "background_color": "#08050B",
+  "theme_color": "#08050B",
+  "categories": ["social"],
+  "icons": [
+    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
